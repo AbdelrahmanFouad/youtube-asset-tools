@@ -1,0 +1,14 @@
+﻿# API Keys — NEVER commit
+.env
+*.env
+
+# Output files
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
